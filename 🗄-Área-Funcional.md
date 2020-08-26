@@ -1,0 +1,1 @@
+Aquí vamos a vaciar todo lo que sea o esté relacionado con la definición. Esta es el area donde mayormente el PO estará en contacto.
