@@ -1,0 +1,1 @@
+Hablemos del diseño, lo que más nos identifica en aluxion. Aquí veremos qué figmas tenemos y otros aspectos importantes relacionados al area de diseño, de tal manera de que todos estemos alineados.
